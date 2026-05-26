@@ -1,1 +1,2 @@
--e "Meu nome ‚ Francisco Ariel.\nMeu hobby ‚ ler livros de fantasia." 
+-e "Meu nome ï¿½ Francisco Ariel.\nMeu hobby ï¿½ ler livros de fantasia." 
+TambÃ©m gosto de jogos de tabuleiro
